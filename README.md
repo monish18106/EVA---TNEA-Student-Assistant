@@ -9,7 +9,7 @@ An intelligent AI-powered assistant for Tamil Nadu Engineering Admissions (TNEA)
 
 ---
 
-## ✨ Features
+## ✨ Features implemented
 
 - 🎯 **Smart Query Routing** – Understands 6 different query types
 - 🗂️ **College Listings** – Find colleges by district
