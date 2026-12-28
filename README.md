@@ -22,7 +22,7 @@ An intelligent AI-powered assistant for Tamil Nadu Engineering Admissions (TNEA)
 
 ---
 
-## 🏗️ Architecture
+## 🏗️ Architecture Diagram
 
 ```
 ┌─────────────────────────────────────────────────┐
