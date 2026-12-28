@@ -1,3 +1,5 @@
+# imports required
+
 from flask import Flask, render_template, request, jsonify, session
 from rag_pipeline import handle_query as rag_handle
 from rag_pipeline import (
